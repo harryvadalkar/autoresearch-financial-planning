@@ -1,0 +1,338 @@
+{
+  "experiments": [
+    {
+      "exp": 0,
+      "description": "Baseline: 4% rule, 50/50, SS 67",
+      "score": 0.990738,
+      "status": "baseline"
+    },
+    {
+      "exp": 1,
+      "description": "Raise withdrawal 4.0% -> 4.2%",
+      "score": 0.997707,
+      "status": "KEEP"
+    },
+    {
+      "exp": 2,
+      "description": "Reduce equity 50% -> 40%",
+      "score": 0.997896,
+      "status": "KEEP"
+    },
+    {
+      "exp": 3,
+      "description": "Delay SS claiming 67 -> 70",
+      "score": 0.998048,
+      "status": "KEEP"
+    },
+    {
+      "exp": 4,
+      "description": "Add Vanguard floor/ceiling spending",
+      "score": 0.988989,
+      "status": "REVERT"
+    },
+    {
+      "exp": 5,
+      "description": "Add guardrails (cut >6%, raise <3%)",
+      "score": 0.996694,
+      "status": "REVERT"
+    },
+    {
+      "exp": 6,
+      "description": "Lower withdrawal 4.2% -> 4.1%",
+      "score": 0.998094,
+      "status": "KEEP"
+    },
+    {
+      "exp": 7,
+      "description": "Endowment trailing avg spending",
+      "score": 0.983757,
+      "status": "REVERT"
+    },
+    {
+      "exp": 8,
+      "description": "Reduce equity 40% -> 35%",
+      "score": 0.998094,
+      "status": "REVERT"
+    },
+    {
+      "exp": 9,
+      "description": "SS claiming 70 -> 69",
+      "score": 0.998094,
+      "status": "REVERT"
+    },
+    {
+      "exp": 10,
+      "description": "Rising equity glide 30% -> 60%",
+      "score": 0.998094,
+      "status": "REVERT"
+    },
+    {
+      "exp": 11,
+      "description": "Early SS at 62",
+      "score": 0.996135,
+      "status": "REVERT"
+    },
+    {
+      "exp": 12,
+      "description": "Sequence-risk safety valve (8% cut)",
+      "score": 0.993301,
+      "status": "REVERT"
+    },
+    {
+      "exp": 13,
+      "description": "Fine-tune withdrawal 4.10% -> 4.15%",
+      "score": 0.998071,
+      "status": "REVERT"
+    },
+    {
+      "exp": 14,
+      "description": "Partial inflation adj (80%)",
+      "score": 0.981488,
+      "status": "REVERT"
+    },
+    {
+      "exp": 15,
+      "description": "Capped inflation adj (max 4%/yr)",
+      "score": 0.998222,
+      "status": "KEEP"
+    },
+    {
+      "exp": 16,
+      "description": "Tighten inflation cap 4.0% -> 3.5%",
+      "score": 0.998386,
+      "status": "KEEP"
+    },
+    {
+      "exp": 17,
+      "description": "Tighten cap 3.5% -> 3.0%",
+      "score": 0.994747,
+      "status": "REVERT"
+    },
+    {
+      "exp": 18,
+      "description": "Try cap at 3.25%",
+      "score": 0.997726,
+      "status": "REVERT"
+    },
+    {
+      "exp": 19,
+      "description": "Tighten deflation floor -2% -> -1%",
+      "score": 0.998389,
+      "status": "KEEP"
+    },
+    {
+      "exp": 20,
+      "description": "raise initial rate 4.2% -> 4.3%",
+      "score": 0.998351,
+      "delta": -3.799999999998249e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 21,
+      "description": "raise initial rate 4.2% -> 4.25%",
+      "score": 0.99837,
+      "delta": -1.8999999999991246e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 22,
+      "description": "inflation cap 3.5% -> 3.75%",
+      "score": 0.998297,
+      "delta": -9.199999999998099e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 23,
+      "description": "deflation floor -1% -> 0% (never cut nominal)",
+      "score": 0.998412,
+      "delta": 2.2999999999995246e-05,
+      "status": "KEEP"
+    },
+    {
+      "exp": 24,
+      "description": "deflation floor -1% -> -0.5%",
+      "score": 0.998395,
+      "delta": -1.6999999999933735e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 25,
+      "description": "equity 40% -> 45%",
+      "score": 0.998389,
+      "delta": -2.2999999999995246e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 26,
+      "description": "equity 40% -> 35%",
+      "score": 0.998389,
+      "delta": -2.2999999999995246e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 27,
+      "description": "SS claiming 70 -> 68",
+      "score": 0.998351,
+      "delta": -6.099999999997774e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 28,
+      "description": "add spending smoothing (blend 70% new + 30% old)",
+      "score": 0.968655,
+      "delta": -0.029756999999999922,
+      "status": "REVERT"
+    },
+    {
+      "exp": 29,
+      "description": "spending smoothing 80% new + 20% old",
+      "score": 0.981312,
+      "delta": -0.017100000000000004,
+      "status": "REVERT"
+    },
+    {
+      "exp": 30,
+      "description": "spending smoothing 90% new + 10% old",
+      "score": 0.990524,
+      "delta": -0.007888000000000006,
+      "status": "REVERT"
+    },
+    {
+      "exp": 31,
+      "description": "inflation cap 3.5% -> 3.6%",
+      "score": 0.99835,
+      "delta": -6.20000000000065e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 32,
+      "description": "inflation cap 3.5% -> 3.4%",
+      "score": 0.998431,
+      "delta": 1.8999999999991246e-05,
+      "status": "KEEP"
+    },
+    {
+      "exp": 33,
+      "description": "lower initial rate 4.2% -> 4.15%",
+      "score": 0.996498,
+      "delta": -0.0019329999999999625,
+      "status": "REVERT"
+    },
+    {
+      "exp": 34,
+      "description": "lower initial rate 4.2% -> 4.1%",
+      "score": 0.992926,
+      "delta": -0.005504999999999982,
+      "status": "REVERT"
+    },
+    {
+      "exp": 35,
+      "description": "rising equity glide 35% -> 55% over 30yr",
+      "score": 0.998389,
+      "delta": -4.199999999998649e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 36,
+      "description": "tighter cap after year 15 (2.5% vs 3.5%)",
+      "score": 0.99705,
+      "delta": -0.0013809999999999656,
+      "status": "REVERT"
+    },
+    {
+      "exp": 37,
+      "description": "two-phase: 4.5% first 10yr, 3.8% after",
+      "score": 0.998389,
+      "delta": -4.199999999998649e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 38,
+      "description": "freeze spending if portfolio < $500K",
+      "score": 0.998367,
+      "delta": -6.399999999995298e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 39,
+      "description": "freeze spending if portfolio < $600K",
+      "score": 0.998329,
+      "delta": -0.00010199999999993548,
+      "status": "REVERT"
+    },
+    {
+      "exp": 40,
+      "description": "asymmetric: 3.5% up, 1.5% down",
+      "score": 0.998387,
+      "delta": -4.399999999993298e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 41,
+      "description": "asymmetric: 3.5% up, 0.5% down",
+      "score": 0.998395,
+      "delta": -3.599999999992498e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 42,
+      "description": "portfolio-aware cap: widen cap if portfolio > 3M",
+      "score": 0.998306,
+      "delta": -0.00012499999999993072,
+      "status": "REVERT"
+    },
+    {
+      "exp": 43,
+      "description": "minimum withdrawal floor at 95% of target",
+      "score": 0.998388,
+      "delta": -4.2999999999904226e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 44,
+      "description": "minimum withdrawal floor at 98% of target",
+      "score": 0.998378,
+      "delta": -5.299999999996974e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 45,
+      "description": "max withdrawal ceiling at 105% of target",
+      "score": 0.998389,
+      "delta": -4.199999999998649e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 46,
+      "description": "floor 95% + ceiling 105% of target",
+      "score": 0.998388,
+      "delta": -4.2999999999904226e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 47,
+      "description": "combine: cap 3.5% + 90/10 smoothing",
+      "score": 0.990524,
+      "delta": -0.007906999999999997,
+      "status": "REVERT"
+    },
+    {
+      "exp": 48,
+      "description": "equity 40% -> 42%",
+      "score": 0.998389,
+      "delta": -4.199999999998649e-05,
+      "status": "REVERT"
+    },
+    {
+      "exp": 49,
+      "description": "micro-tune initial rate to 4.22%",
+      "score": 0.998381,
+      "delta": -4.999999999999449e-05,
+      "status": "REVERT"
+    }
+  ],
+  "total": 50,
+  "keeps": 9,
+  "reverts": 40,
+  "final_score": 0.998431
+}

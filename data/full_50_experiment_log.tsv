@@ -1,0 +1,51 @@
+experiment	score	status	description
+0	0.990738	baseline	Baseline: 4% rule, 50/50, SS 67
+1	0.997707	KEEP	Raise withdrawal 4.0% -> 4.2%
+2	0.997896	KEEP	Reduce equity 50% -> 40%
+3	0.998048	KEEP	Delay SS claiming 67 -> 70
+4	0.988989	REVERT	Add Vanguard floor/ceiling spending
+5	0.996694	REVERT	Add guardrails (cut >6%, raise <3%)
+6	0.998094	KEEP	Lower withdrawal 4.2% -> 4.1%
+7	0.983757	REVERT	Endowment trailing avg spending
+8	0.998094	REVERT	Reduce equity 40% -> 35%
+9	0.998094	REVERT	SS claiming 70 -> 69
+10	0.998094	REVERT	Rising equity glide 30% -> 60%
+11	0.996135	REVERT	Early SS at 62
+12	0.993301	REVERT	Sequence-risk safety valve (8% cut)
+13	0.998071	REVERT	Fine-tune withdrawal 4.10% -> 4.15%
+14	0.981488	REVERT	Partial inflation adj (80%)
+15	0.998222	KEEP	Capped inflation adj (max 4%/yr)
+16	0.998386	KEEP	Tighten inflation cap 4.0% -> 3.5%
+17	0.994747	REVERT	Tighten cap 3.5% -> 3.0%
+18	0.997726	REVERT	Try cap at 3.25%
+19	0.998389	KEEP	Tighten deflation floor -2% -> -1%
+20	0.998351	REVERT	raise initial rate 4.2% -> 4.3%
+21	0.998370	REVERT	raise initial rate 4.2% -> 4.25%
+22	0.998297	REVERT	inflation cap 3.5% -> 3.75%
+23	0.998412	KEEP	deflation floor -1% -> 0% (never cut nominal)
+24	0.998395	REVERT	deflation floor -1% -> -0.5%
+25	0.998389	REVERT	equity 40% -> 45%
+26	0.998389	REVERT	equity 40% -> 35%
+27	0.998351	REVERT	SS claiming 70 -> 68
+28	0.968655	REVERT	add spending smoothing (blend 70% new + 30% old)
+29	0.981312	REVERT	spending smoothing 80% new + 20% old
+30	0.990524	REVERT	spending smoothing 90% new + 10% old
+31	0.998350	REVERT	inflation cap 3.5% -> 3.6%
+32	0.998431	KEEP	inflation cap 3.5% -> 3.4%
+33	0.996498	REVERT	lower initial rate 4.2% -> 4.15%
+34	0.992926	REVERT	lower initial rate 4.2% -> 4.1%
+35	0.998389	REVERT	rising equity glide 35% -> 55% over 30yr
+36	0.997050	REVERT	tighter cap after year 15 (2.5% vs 3.5%)
+37	0.998389	REVERT	two-phase: 4.5% first 10yr, 3.8% after
+38	0.998367	REVERT	freeze spending if portfolio < $500K
+39	0.998329	REVERT	freeze spending if portfolio < $600K
+40	0.998387	REVERT	asymmetric: 3.5% up, 1.5% down
+41	0.998395	REVERT	asymmetric: 3.5% up, 0.5% down
+42	0.998306	REVERT	portfolio-aware cap: widen cap if portfolio > 3M
+43	0.998388	REVERT	minimum withdrawal floor at 95% of target
+44	0.998378	REVERT	minimum withdrawal floor at 98% of target
+45	0.998389	REVERT	max withdrawal ceiling at 105% of target
+46	0.998388	REVERT	floor 95% + ceiling 105% of target
+47	0.990524	REVERT	combine: cap 3.5% + 90/10 smoothing
+48	0.998389	REVERT	equity 40% -> 42%
+49	0.998381	REVERT	micro-tune initial rate to 4.22%

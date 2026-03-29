@@ -1,0 +1,11 @@
+9c63f99ef180f47a1747fd4db21f377cb008d984 Exp32: inflation cap 3.5% -> 3.4%
+d8a503ecd723446b868f30f4979daa3b2912ef06 Exp23: deflation floor -1% -> 0% (never cut nominal)
+e95966deb3e4686f101563b9ae39164bce46b3a6 Exp19: tighten deflation floor -2% -> -1%
+eab34f74459889ac2d00945e9aa6b376896e18f7 Exp16: tighten inflation cap 4.0% -> 3.5%
+263b171f9e69b3d829259f816c3d7390ceac4727 Exp15: 4.2% with capped inflation adjustment (max 4%/yr, min -2%)
+1a3c60b464b169ae3d283c5408a20723f151d014 Exp6: lower withdrawal rate 4.2% -> 4.1% to reduce vol
+8778959cc4dff8f30493b790de281ec70a37ba53 Exp3: delay Social Security claiming 67 -> 70
+ff556917229e83f65881d4df49327868e209db22 Exp2: reduce equity allocation 50% -> 40%
+bbe0d174bee21c066d93185ca9e56d63b3608b58 Exp1: raise withdrawal rate 4.0% -> 4.2%
+6dde6c73cd209fc84144e8a951aa01201b59049c Baseline: fixed 4% rule, 50/50 allocation, SS at 67
+9d1c8c3ce5596c91077fe1dbba3c19c09d348526 Initial: immutable evaluator
